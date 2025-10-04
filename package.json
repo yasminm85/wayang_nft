@@ -1,0 +1,21 @@
+{
+  "name": "wayang_nft",
+  "version": "1.0.0",
+  "description": "",
+  "main": "truffle-config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+  "compile": "truffle compile",
+  "migrate": "truffle migrate",
+  "test": "truffle test",
+  "console": "truffle console"
+},
+  "keywords": [],
+  "author": "Gabut Reborn",
+  "license": "ISC",
+  "devDependencies": {
+  "truffle": "^5.11.5"
+}
+}
