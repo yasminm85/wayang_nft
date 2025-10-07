@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;     
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+.tagline-swiper .swiper-slide {
+  opacity: 0 !important;
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.tagline-swiper .swiper-slide-active {
+  opacity: 1 !important;
+  position: relative !important;
+}
